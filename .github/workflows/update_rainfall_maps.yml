@@ -3,7 +3,7 @@ permissions:
   contents: write
 on:
   schedule:
-    - cron: '17 3,6,18 * * *' # updated every 12 hour since server is kinda bad rn
+    - cron: '17 1,4,16 * * *' # updated every 12 hour since server is kinda bad rn
       timezone: 'Asia/Singapore'
   workflow_dispatch:
 
