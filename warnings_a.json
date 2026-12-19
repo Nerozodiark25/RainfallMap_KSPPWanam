@@ -1,8 +1,8 @@
 {
   "map": "a",
   "area": "Wanam",
-  "generated": "19 December 2026 22:15",
-  "last_update": "2026-12-19T14:15:25Z",
+  "generated": "20 December 2026 07:06",
+  "last_update": "2026-12-19T23:06:42Z",
   "timezone": "UTC+8",
   "thresholds": {
     "peak_heavy_mm": 20.0,
@@ -12,45 +12,10 @@
     "h24_extreme_mm": 50.0,
     "h24_moderate_mm": 15.0
   },
-  "has_warnings": true,
+  "has_warnings": false,
   "n_heavy": 0,
   "n_extreme": 0,
-  "n_moderate": 3,
-  "stations": [
-    {
-      "lat": -7.433882,
-      "lon": 139.128696,
-      "peak_mm": 4.0,
-      "expected_24h_mm": 16.0,
-      "max_pop": 100,
-      "level": "moderate",
-      "peak_level": "normal",
-      "h24_level": "moderate"
-    },
-    {
-      "lat": -7.483089,
-      "lon": 139.125148,
-      "peak_mm": 5.6,
-      "expected_24h_mm": 15.8,
-      "max_pop": 100,
-      "level": "moderate",
-      "peak_level": "normal",
-      "h24_level": "moderate"
-    },
-    {
-      "lat": -7.534095,
-      "lon": 139.124189,
-      "peak_mm": 6.5,
-      "expected_24h_mm": 16.2,
-      "max_pop": 100,
-      "level": "moderate",
-      "peak_level": "normal",
-      "h24_level": "moderate"
-    }
-  ],
-  "summary": [
-    "MODERATE: Peak 4.0 mm / 24h 16.0 mm @ (-7.434, 139.129)",
-    "MODERATE: Peak 5.6 mm / 24h 15.8 mm @ (-7.483, 139.125)",
-    "MODERATE: Peak 6.5 mm / 24h 16.2 mm @ (-7.534, 139.124)"
-  ]
+  "n_moderate": 0,
+  "stations": [],
+  "summary": []
 }
