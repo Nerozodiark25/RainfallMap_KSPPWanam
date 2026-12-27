@@ -1,8 +1,8 @@
 {
   "map": "a",
   "area": "Wanam",
-  "generated": "27 December 2026 07:42",
-  "last_update": "2026-12-26T23:43:02Z",
+  "generated": "27 December 2026 23:24",
+  "last_update": "2026-12-27T15:24:41Z",
   "timezone": "UTC+8",
   "thresholds": {
     "peak_heavy_mm": 20.0,
@@ -12,10 +12,23 @@
     "h24_extreme_mm": 50.0,
     "h24_moderate_mm": 15.0
   },
-  "has_warnings": false,
+  "has_warnings": true,
   "n_heavy": 0,
   "n_extreme": 0,
-  "n_moderate": 0,
-  "stations": [],
-  "summary": []
+  "n_moderate": 1,
+  "stations": [
+    {
+      "lat": -7.544458,
+      "lon": 139.211885,
+      "peak_mm": 5.9,
+      "expected_24h_mm": 15.1,
+      "max_pop": 100,
+      "level": "moderate",
+      "peak_level": "normal",
+      "h24_level": "moderate"
+    }
+  ],
+  "summary": [
+    "MODERATE: Peak 5.9 mm / 24h 15.1 mm @ (-7.544, 139.212)"
+  ]
 }
