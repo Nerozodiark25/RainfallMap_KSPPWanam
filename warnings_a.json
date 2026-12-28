@@ -1,8 +1,8 @@
 {
   "map": "a",
   "area": "Wanam",
-  "generated": "28 December 2026 07:58",
-  "last_update": "2026-12-27T23:58:32Z",
+  "generated": "29 December 2026 03:08",
+  "last_update": "2026-12-28T19:08:56Z",
   "timezone": "UTC+8",
   "thresholds": {
     "peak_heavy_mm": 20.0,
@@ -12,10 +12,144 @@
     "h24_extreme_mm": 50.0,
     "h24_moderate_mm": 15.0
   },
-  "has_warnings": false,
+  "has_warnings": true,
   "n_heavy": 0,
   "n_extreme": 0,
-  "n_moderate": 0,
-  "stations": [],
-  "summary": []
+  "n_moderate": 12,
+  "stations": [
+    {
+      "lat": -7.418098,
+      "lon": 139.411958,
+      "peak_mm": 6.5,
+      "expected_24h_mm": 18.3,
+      "max_pop": 100,
+      "level": "moderate",
+      "peak_level": "normal",
+      "h24_level": "moderate"
+    },
+    {
+      "lat": -7.541398,
+      "lon": 139.314494,
+      "peak_mm": 5.2,
+      "expected_24h_mm": 15.8,
+      "max_pop": 100,
+      "level": "moderate",
+      "peak_level": "normal",
+      "h24_level": "moderate"
+    },
+    {
+      "lat": -7.417665,
+      "lon": 139.254164,
+      "peak_mm": 4.9,
+      "expected_24h_mm": 16.3,
+      "max_pop": 100,
+      "level": "moderate",
+      "peak_level": "normal",
+      "h24_level": "moderate"
+    },
+    {
+      "lat": -7.538175,
+      "lon": 139.414435,
+      "peak_mm": 6.2,
+      "expected_24h_mm": 17.5,
+      "max_pop": 100,
+      "level": "moderate",
+      "peak_level": "normal",
+      "h24_level": "moderate"
+    },
+    {
+      "lat": -7.457856,
+      "lon": 139.334512,
+      "peak_mm": 5.8,
+      "expected_24h_mm": 17.1,
+      "max_pop": 100,
+      "level": "moderate",
+      "peak_level": "normal",
+      "h24_level": "moderate"
+    },
+    {
+      "lat": -7.478197,
+      "lon": 139.39261,
+      "peak_mm": 6.0,
+      "expected_24h_mm": 17.1,
+      "max_pop": 100,
+      "level": "moderate",
+      "peak_level": "normal",
+      "h24_level": "moderate"
+    },
+    {
+      "lat": -7.405477,
+      "lon": 139.35747,
+      "peak_mm": 6.1,
+      "expected_24h_mm": 18.1,
+      "max_pop": 100,
+      "level": "moderate",
+      "peak_level": "normal",
+      "h24_level": "moderate"
+    },
+    {
+      "lat": -7.52229,
+      "lon": 139.365513,
+      "peak_mm": 5.9,
+      "expected_24h_mm": 16.6,
+      "max_pop": 100,
+      "level": "moderate",
+      "peak_level": "normal",
+      "h24_level": "moderate"
+    },
+    {
+      "lat": -7.493106,
+      "lon": 139.298209,
+      "peak_mm": 5.3,
+      "expected_24h_mm": 16.1,
+      "max_pop": 100,
+      "level": "moderate",
+      "peak_level": "normal",
+      "h24_level": "moderate"
+    },
+    {
+      "lat": -7.544151,
+      "lon": 139.265404,
+      "peak_mm": 4.8,
+      "expected_24h_mm": 15.1,
+      "max_pop": 100,
+      "level": "moderate",
+      "peak_level": "normal",
+      "h24_level": "moderate"
+    },
+    {
+      "lat": -7.413118,
+      "lon": 139.302798,
+      "peak_mm": 5.6,
+      "expected_24h_mm": 17.2,
+      "max_pop": 100,
+      "level": "moderate",
+      "peak_level": "normal",
+      "h24_level": "moderate"
+    },
+    {
+      "lat": -7.457752,
+      "lon": 139.270066,
+      "peak_mm": 5.1,
+      "expected_24h_mm": 16.2,
+      "max_pop": 100,
+      "level": "moderate",
+      "peak_level": "normal",
+      "h24_level": "moderate"
+    }
+  ],
+  "summary": [
+    "MODERATE: Peak 6.5 mm / 24h 18.3 mm @ (-7.418, 139.412)",
+    "MODERATE: Peak 5.2 mm / 24h 15.8 mm @ (-7.541, 139.314)",
+    "MODERATE: Peak 4.9 mm / 24h 16.3 mm @ (-7.418, 139.254)",
+    "MODERATE: Peak 6.2 mm / 24h 17.5 mm @ (-7.538, 139.414)",
+    "MODERATE: Peak 5.8 mm / 24h 17.1 mm @ (-7.458, 139.335)",
+    "MODERATE: Peak 6.0 mm / 24h 17.1 mm @ (-7.478, 139.393)",
+    "MODERATE: Peak 6.1 mm / 24h 18.1 mm @ (-7.405, 139.357)",
+    "MODERATE: Peak 5.9 mm / 24h 16.6 mm @ (-7.522, 139.366)",
+    "MODERATE: Peak 5.3 mm / 24h 16.1 mm @ (-7.493, 139.298)",
+    "MODERATE: Peak 4.8 mm / 24h 15.1 mm @ (-7.544, 139.265)",
+    "MODERATE: Peak 5.6 mm / 24h 17.2 mm @ (-7.413, 139.303)",
+    "MODERATE: Peak 5.1 mm / 24h 16.2 mm @ (-7.458, 139.270)"
+  ]
 }
