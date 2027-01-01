@@ -1,8 +1,8 @@
 {
   "map": "a",
   "area": "Wanam",
-  "generated": "01 January 2027 09:26",
-  "last_update": "2027-01-01T01:26:14Z",
+  "generated": "02 January 2027 00:45",
+  "last_update": "2027-01-01T16:45:22Z",
   "timezone": "UTC+8",
   "thresholds": {
     "peak_heavy_mm": 20.0,
